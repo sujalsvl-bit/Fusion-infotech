@@ -80,7 +80,7 @@ export default function RootLayout({
           Skip to content
         </a>
         <Header />
-        <main id="main-content" className="min-h-screen w-full min-w-0 overflow-x-clip">
+        <main id="main-content" className="w-full min-w-0 overflow-x-clip">
           {children}
         </main>
         <Footer />
