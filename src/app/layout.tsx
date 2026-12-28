@@ -71,7 +71,7 @@ export default function RootLayout({
       lang="en"
       className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable}`}
     >
-      <body className="font-sans antialiased bg-surface-light text-ink-dark selection:bg-cyan-fiber/25">
+      <body className="font-sans antialiased bg-[#1D2733] text-ink-dark selection:bg-cyan-fiber/25">
         <LocalBusinessSchema />
         <a
           href="#main-content"
@@ -80,7 +80,7 @@ export default function RootLayout({
           Skip to content
         </a>
         <Header />
-        <main id="main-content" className="w-full min-w-0 overflow-x-clip">
+        <main id="main-content" className="w-full min-w-0 bg-surface-light overflow-x-clip">
           {children}
         </main>
         <Footer />

@@ -26,11 +26,40 @@ export default function AboutPage() {
   return (
     <div>
       <PageHero
-        eyebrow="KEY STRENGTHS & WHY CHOOSE US"
-        title="Strengths & Why Choose Fusion Infotech"
-        subtitle="Overview, integrated value proposition, organizational governance, six core values, and why telecom operators, OEMs, ISPs, and municipal bodies partner with Fusion Infotech."
+        eyebrow="ABOUT US // AT A GLANCE"
+        title="About Fusion Infotech"
+        subtitle={about.subtitle}
         meta={`GSTIN: ${company.contact.gstin} // ${company.address.city}, ${company.address.state}`}
       />
+
+      {/* Quick At-a-Glance Navigation Strip */}
+      <div className="border-b border-surface-line bg-[#F3F6F9]">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-4 sm:px-6 lg:px-8">
+          <p className="text-sm font-medium text-[#2D3A49]">
+            All key details about Fusion Infotech in short — explore further:
+          </p>
+          <div className="flex flex-wrap gap-2">
+            <Link
+              href="/projects-and-clients/"
+              className="rounded-sm border border-[#249FD4]/50 bg-white px-3 py-1.5 font-mono text-[11px] font-semibold text-[#187FB0] hover:bg-[#EAF5FB]"
+            >
+              Working Partners →
+            </Link>
+            <Link
+              href="/services/"
+              className="rounded-sm border border-surface-line bg-white px-3 py-1.5 font-mono text-[11px] font-semibold text-[#2D3A49] hover:border-[#249FD4]"
+            >
+              Technologies →
+            </Link>
+            <Link
+              href="/safety-and-quality/"
+              className="rounded-sm border border-surface-line bg-white px-3 py-1.5 font-mono text-[11px] font-semibold text-[#2D3A49] hover:border-[#249FD4]"
+            >
+              Commitments →
+            </Link>
+          </div>
+        </div>
+      </div>
 
       {/* Overview & Value Proposition (Light) */}
       <section className="bg-white text-ink-dark border-b border-surface-line py-16 sm:py-20">

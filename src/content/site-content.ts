@@ -72,9 +72,9 @@ export const company = {
 export const navigation = {
   items: [
     { label: "Home", href: "/" },
+    { label: "About Us", href: "/about/" },
+    { label: "Working Partners", href: "/projects-and-clients/" },
     { label: "Technologies", href: "/services/" },
-    { label: "Strengths", href: "/about/" },
-    { label: "Clients & Delivery", href: "/projects-and-clients/" },
     { label: "Commitments", href: "/safety-and-quality/" },
     { label: "Contact", href: "/contact/" },
   ],
@@ -823,20 +823,20 @@ export const seoMeta = {
       "Fusion Infotech is a telecom infrastructure company in Surat, Gujarat delivering OFC contractor services, HDD trenchless works, FTTH installation, DWDM/OLT deployment, fiber maintenance, electrical power, and smart mobility systems.",
   },
   about: {
-    title: "About Fusion Infotech | Telecom & Infrastructure Engineering, Surat",
+    title: "About Us | Fusion Infotech — Surat, Gujarat",
     description:
-      "Overview, vision, mission, core values, and organizational governance of Fusion Infotech — telecom, electrical, and smart urban infrastructure specialists in Surat, Gujarat.",
+      "About Fusion Infotech: company snapshot, key strengths, vision, mission, core values, governance, and why choose Fusion Infotech for telecom and infrastructure engineering in Surat, Gujarat.",
   },
   services: {
     title:
-      "Services | OFC, HDD, FTTH Installation, Fiber Maintenance & Smart Mobility",
+      "Technologies & Services | OFC, HDD, FTTH Installation & Smart Mobility",
     description:
-      "Explore Fusion Infotech services: Active & Passive Telecom, FTTH/OLT/DWDM optical solutions, OFC laying, HDD contractor works, ROW liaisoning, 24/7 fiber maintenance, electrical power, traffic signals, and PIS.",
+      "Explore Fusion Infotech technologies and services: Active & Passive Telecom, FTTH/OLT/DWDM optical solutions, OFC laying, HDD contractor works, ROW liaisoning, 24/7 fiber maintenance, electrical power, traffic signals, and PIS.",
   },
   projects: {
-    title: "Projects & Clients | Fusion Infotech — Surat, Gujarat",
+    title: "Working Partners | Fusion Infotech — Surat, Gujarat",
     description:
-      "Trusted by Reliance Jio Infocomm Ltd., Bharti Airtel Limited, Vodafone Idea Limited (Vi), TATA Communications, Tata Sky (Tata Play), Nokia Corporation, Cisco Systems, and Surat Municipal Corporation (SMC).",
+      "Working partners of Fusion Infotech: Reliance Jio Infocomm Ltd., Bharti Airtel Limited, Vodafone Idea Limited (Vi), TATA Communications, Tata Sky (Tata Play), Nokia Corporation, Cisco Systems, and Surat Municipal Corporation (SMC).",
   },
   safety: {
     title: "Safety & Quality (HSE & QA/QC) | Fusion Infotech",

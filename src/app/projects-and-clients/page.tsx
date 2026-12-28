@@ -25,8 +25,8 @@ export default function ProjectsAndClientsPage() {
     <div>
       <PageHero
         eyebrow="WORKING PARTNERS & DELIVERED BENCHMARKS"
-        title="Clients & Delivered Commitments"
-        subtitle="Working partners with their logos, execution scope, and documented delivery benchmarks across telecom, broadband, and smart urban infrastructure."
+        title="Working Partners"
+        subtitle="Trusted by India's leading telecom operators, global OEMs, ISPs & municipal bodies — partner logos, scope of work, and delivered execution benchmarks."
       />
 
       {/* Client list — TEXT ONLY, no logos */}
