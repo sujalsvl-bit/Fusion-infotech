@@ -53,11 +53,20 @@ export const metadata: Metadata = {
     title: seoMeta.home.title,
     description: seoMeta.home.description,
     url: SITE_URL,
+    images: [
+      {
+        url: "/images/og-logo.png",
+        width: 512,
+        height: 512,
+        alt: `${company.name} logo`,
+      },
+    ],
   },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     title: seoMeta.home.title,
     description: seoMeta.home.description,
+    images: ["/images/og-logo.png"],
   },
 };
 
