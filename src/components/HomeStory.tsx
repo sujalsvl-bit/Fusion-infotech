@@ -1,11 +1,12 @@
 import fusionLogo from "@/assets/fusion-logo.jpg";
+import { ChevronDown } from "lucide-react";
 import { about, company, clients } from "@/content/site-content";
 import { HeroCityGridSvg } from "./svg/HeroCityGridSvg";
 import { PartnerLogo } from "./PartnerLogo";
 
 /**
- * Clean, single-flow landing page:
- * 1. Fusion Infotech logo, name & tagline
+ * Clean, balanced landing page:
+ * 1. Full-viewport Hero (logo, name & tagline) sized cleanly for both phone & desktop
  * 2. Very short, complete About Us intro (key strengths)
  * 3. Trusted Working Partners (logos + names)
  * All other details live in the Footer and dedicated tabs.
@@ -13,37 +14,44 @@ import { PartnerLogo } from "./PartnerLogo";
 export function HomeStory() {
   return (
     <div className="relative w-full min-w-0 overflow-x-clip">
-      {/* HERO: Logo, Name & Tagline */}
-      <section className="relative overflow-hidden bg-logo-canvas border-b border-surface-line">
+      {/* HERO: Full-viewport Logo, Name & Tagline on clean logo-matched background */}
+      <section className="relative flex min-h-[calc(100svh-122px)] lg:min-h-[calc(100svh-79px)] flex-col items-center justify-center overflow-hidden bg-logo-canvas border-b border-surface-line">
         <div className="pointer-events-none absolute inset-0 z-0">
           <HeroCityGridSvg />
         </div>
 
-        <div className="relative z-10 mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
-          <div className="flex flex-col items-center text-center">
-            <div className="flex h-28 w-36 sm:h-36 sm:w-44 items-center justify-center rounded-2xl bg-white p-3 shadow-soft border border-surface-line/80">
-              <img
-                src={fusionLogo.src}
-                alt={`${company.name} logo`}
-                width={fusionLogo.width}
-                height={fusionLogo.height}
-                className="h-full w-full object-contain"
-              />
-            </div>
-
-            <h1 className="mt-5 font-sans text-3xl sm:text-5xl font-medium tracking-[0.18em] sm:tracking-[0.22em] text-[#2D3A49] leading-tight">
-              FUS<span className="font-bold text-[#249FD4]">I</span>ON{" "}
-              <span className="font-bold text-[#249FD4]">I</span>NFOTECH
-            </h1>
-            <div
-              className="mt-2.5 h-[3px] w-48 sm:w-72 rounded-full bg-[#2D3A49]"
-              aria-hidden="true"
+        <div className="relative z-10 mx-auto flex w-full max-w-6xl flex-1 flex-col items-center justify-center px-5 pt-10 pb-24 sm:px-6 md:py-16 lg:px-8 text-center">
+          <div className="flex h-36 w-44 sm:h-48 sm:w-60 lg:h-52 lg:w-64 items-center justify-center rounded-2xl bg-white p-4 sm:p-5 shadow-soft border border-surface-line/80">
+            <img
+              src={fusionLogo.src}
+              alt={`${company.name} logo`}
+              width={fusionLogo.width}
+              height={fusionLogo.height}
+              className="h-full w-full object-contain"
             />
-
-            <p className="mt-4 max-w-2xl font-sans text-base sm:text-xl font-medium leading-relaxed text-[#4F6073]">
-              {company.tagline}
-            </p>
           </div>
+
+          <h1 className="mt-7 sm:mt-9 font-sans text-[1.75rem] sm:text-5xl lg:text-6xl font-medium tracking-[0.14em] sm:tracking-[0.2em] lg:tracking-[0.22em] text-[#2D3A49] leading-tight whitespace-nowrap">
+            FUS<span className="font-bold text-[#249FD4]">I</span>ON{" "}
+            <span className="font-bold text-[#249FD4]">I</span>NFOTECH
+          </h1>
+          <div
+            className="mt-3 sm:mt-4 h-[3px] w-56 sm:w-80 lg:w-[28rem] rounded-full bg-[#2D3A49]"
+            aria-hidden="true"
+          />
+
+          <p className="mt-5 sm:mt-6 max-w-xl lg:max-w-2xl font-sans text-base sm:text-xl lg:text-2xl font-medium leading-relaxed text-[#4F6073]">
+            {company.tagline}
+          </p>
+
+          <a
+            href="#about"
+            className="mt-10 sm:mt-12 inline-flex flex-col items-center gap-1 font-mono text-[10px] uppercase tracking-[0.2em] text-[#187FB0] transition-opacity hover:opacity-75"
+            aria-label="Scroll to About Us"
+          >
+            <span>Scroll</span>
+            <ChevronDown className="h-4 w-4 animate-bounce motion-reduce:animate-none" aria-hidden="true" />
+          </a>
         </div>
       </section>
 

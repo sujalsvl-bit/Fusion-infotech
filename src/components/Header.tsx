@@ -95,7 +95,7 @@ export function Header() {
       {/* Visible mobile page bar so all inner pages are immediately accessible */}
       <nav
         aria-label="Quick page navigation"
-        className="flex lg:hidden items-center gap-1.5 overflow-x-auto border-t border-surface-line/80 bg-[#F3F6F9] px-3 py-2"
+        className="no-scrollbar flex lg:hidden items-center gap-1.5 overflow-x-auto border-t border-surface-line/80 bg-[#F3F6F9] px-3 py-2"
       >
         {navigation.items.map((item) => {
           const active = isActive(item.href);
