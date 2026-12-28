@@ -72,7 +72,6 @@ export const company = {
 export const navigation = {
   items: [
     { label: "Home", href: "/" },
-    { label: "About Us", href: "/about/" },
     { label: "Working Partners", href: "/projects-and-clients/" },
     { label: "Technologies", href: "/services/" },
     { label: "Commitments", href: "/safety-and-quality/" },
